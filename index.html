@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎁 Cadeau d'Amitié</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page d'accueil avec le cadeau animé -->
+    <div id="mainPage" class="container">
+        <h1>Pour toi Ariane 💝</h1>
+        <div class="gift-wrapper" onclick="openGift()">
+            <div class="gift">
+                <div class="gift-box"></div>
+                <div class="gift-ribbon"></div>
+                <div class="gift-bow"></div>
+                <span class="gift-emoji">🎁</span>
+            </div>
+        </div>
+        <p class="hint">Clique pour l'ouverture ✨</p>
+    </div>
+
+    <!-- Page cadeau (modale) -->
+    <div id="giftPage" class="gift-page hidden">
+        <button class="close-btn" onclick="closeGift()">✕</button>
+        
+        <div class="gift-content">
+            <!-- Carrousel circulaire des photos -->
+            <div class="photo-circle-container">
+                <div class="circle-photos">
+                    <img src="IMG-20260515-WA0043.jpg" alt="Photo 1" class="circle-photo active">
+                    <img src="IMG-20260515-WA0045.jpg" alt="Photo 2" class="circle-photo">
+                    <img src="IMG-20260515-WA0046.jpg" alt="Photo 3" class="circle-photo">
+                </div>
+                
+                <!-- Feux d'artifice -->
+                <div class="fireworks"></div>
+                
+                <!-- Étoiles -->
+                <div class="stars-container">
+                    <span class="star">⭐</span>
+                    <span class="star">✨</span>
+                    <span class="star">⭐</span>
+                    <span class="star">✨</span>
+                    <span class="star">⭐</span>
+                    <span class="star">✨</span>
+                    <span class="star">⭐</span>
+                    <span class="star">✨</span>
+                </div>
+                
+                <!-- Roses -->
+                <div class="roses-container">
+                    <span class="rose">🌹</span>
+                    <span class="rose">🌹</span>
+                    <span class="rose">🌹</span>
+                    <span class="rose">🌹</span>
+                    <span class="rose">🌹</span>
+                    <span class="rose">🌹</span>
+                </div>
+                
+                <!-- Boutons de navigation -->
+                <button class="circle-nav prev" onclick="prevPhoto()">❮</button>
+                <button class="circle-nav next" onclick="nextPhoto()">❯</button>
+            </div>
+
+            <!-- Poème d'amitié qui défile -->
+            <div class="poem-container">
+                <div class="poem">
+                    <h2 style="margin-bottom: 1.5rem; font-size: 1.8rem;">À toi Ariane 💫</h2>
+                    <p>Il y a des personnes qu'on croise sans vraiment s'en souvenir.</p>
+                    <p>Et puis il y a celles qui arrivent doucement dans notre vie,</p>
+                    <p>sans bruit, sans prévenir,</p>
+                    <p>et qui laissent quelque chose d'inoubliable dans le cœur.</p>
+                    <p>Toi, tu fais partie de ces rares personnes.</p>
+                    <p></p>
+                    <p>Je ne sais pas si tu réalises à quel point ta présence compte.</p>
+                    <p>Parfois, un simple mot de toi suffit</p>
+                    <p>à rendre une journée plus légère,</p>
+                    <p>à faire sourire quand tout semble lourd,</p>
+                    <p>à rappeler qu'on n'est pas seul.</p>
+                    <p></p>
+                    <p>Ton amitié est ce cadeau silencieux</p>
+                    <p>qu'on ne voit pas avec les yeux,</p>
+                    <p>mais qu'on ressent profondément.</p>
+                    <p>Une douceur dans les jours difficiles,</p>
+                    <p>une lumière dans les moments sombres.</p>
+                    <p></p>
+                    <p>Tu es cette personne qu'on remercie intérieurement</p>
+                    <p>juste parce qu'elle existe.</p>
+                    <p>Sans forcément le dire chaque jour,</p>
+                    <p>on sait qu'elle a une place spéciale.</p>
+                    <p>Une place qu'aucun temps,</p>
+                    <p>aucune distance,</p>
+                    <p>aucun silence ne pourra enlever.</p>
+                    <p></p>
+                    <p>La vie change beaucoup de choses.</p>
+                    <p>Elle éloigne parfois les chemins,</p>
+                    <p>elle fait passer des saisons,</p>
+                    <p>elle transforme les jours.</p>
+                    <p>Mais certaines personnes restent gravées,</p>
+                    <p>comme une empreinte douce</p>
+                    <p>qu'aucun vent n'efface.</p>
+                    <p></p>
+                    <p>Si un jour tu doutes de toi,</p>
+                    <p>si un jour le monde te semble froid,</p>
+                    <p>souviens-toi qu'il existe quelqu'un</p>
+                    <p>qui est reconnaissant de t'avoir connue,</p>
+                    <p>quelqu'un qui garde précieusement</p>
+                    <p>chaque souvenir, chaque rire, chaque instant partagé.</p>
+                    <p></p>
+                    <p>Tu es bien plus qu'une amie.</p>
+                    <p>Tu es une présence qui rassure,</p>
+                    <p>un souvenir qui réchauffe,</p>
+                    <p>une étoile discrète</p>
+                    <p>qui éclaire sans le savoir.</p>
+                    <p></p>
+                    <p>Merci d'être toi.</p>
+                    <p>Merci pour ta sincérité,</p>
+                    <p>pour ton cœur,</p>
+                    <p>pour cette façon d'exister</p>
+                    <p>qui laisse du beau chez les autres.</p>
+                    <p></p>
+                    <p>Peu importe où le temps nous mène,</p>
+                    <p>certaines personnes deviennent éternelles dans nos pensées.</p>
+                    <p>Et toi…</p>
+                    <p>tu fais partie de ces personnes</p>
+                    <p>qu'on garde dans le cœur,</p>
+                    <p>non pas pour un moment,</p>
+                    <p>mais pour toujours.</p>
+                </div>
+            </div>
+
+            <!-- Boutons d'interaction -->
+            <div class="controls">
+                <button class="btn" onclick="playSound()">🔊 Joue le son</button>
+                <button class="btn" onclick="scrollPoem()">📜 Défile le poème</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio pour le son -->
+    <audio id="giftSound" preload="auto">
+        <source src="AUD-20260515-WA0047 (2).mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
